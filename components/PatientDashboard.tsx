@@ -235,9 +235,7 @@ export const PatientDashboard: React.FC<PatientDashboardProps> = ({ lang, user, 
     setAiLoading(false);
   };
 
-  const onInteract = (action: string) => {
-    console.log(`User interaction: ${action}`);
-  };
+  const onInteract = (_action: string) => {};
 
   const serviceColors = [
     'bg-blue-50 text-blue-600',
@@ -386,9 +384,8 @@ export const PatientDashboard: React.FC<PatientDashboardProps> = ({ lang, user, 
         </div>
         <AvailableEscorts
           lang={lang}
-          onBook={(service, slot) => {
+          onBook={(_service, _slot) => {
             // Navigate to order confirmation with pre-filled data
-            console.log('Booking service:', service, 'slot:', slot);
             // This will be handled by parent component
           }}
         />
